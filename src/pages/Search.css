@@ -1,12 +1,12 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
 
 :root {
-  --primary-color: #007bff;
-  --background-color: #f8f9fa;
-  --text-color: #333;
-  --container-bg: #fff;
-  --border-color: #dee2e6;
-  --shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  --primary-color: #3B82F6;
+  --background-color: #F9FAFB;
+  --text-color: #1F2937;
+  --container-bg: #FFFFFF;
+  --border-color: #E5E7EB;
+  --shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
 }
 
 body {
@@ -35,7 +35,7 @@ body {
 
 .header p {
   font-size: 1.1rem;
-  color: #6c757d;
+  color: #6B7280;
 }
 
 .search-box {
@@ -57,7 +57,7 @@ body {
   cursor: pointer;
   font-size: 1rem;
   font-weight: 600;
-  color: #6c757d;
+  color: #6B7280;
   transition: color 0.2s, border-bottom 0.2s;
   border-bottom: 3px solid transparent;
 }
@@ -73,7 +73,7 @@ body {
 
 .search-section p,
 .upload-section p {
-  color: #6c757d;
+  color: #6B7280;
   margin-bottom: 1.5rem;
 }
 
@@ -95,8 +95,8 @@ body {
 }
 
 .file-label {
-  background-color: #f1f3f5;
-  color: #495057;
+  background-color: #F3F4F6;
+  color: #4B5563;
   padding: 2rem;
   border-radius: 4px;
   cursor: pointer;
@@ -110,7 +110,7 @@ body {
 }
 
 .file-label:hover {
-  background-color: #e9ecef;
+  background-color: #E5E7EB;
 }
 
 .search-button {
@@ -128,11 +128,11 @@ body {
 }
 
 .search-button:hover:not(:disabled) {
-  background-color: #0056b3;
+  background-color: #2563EB;
 }
 
 .search-button:disabled {
-  background-color: #a0c3ff;
+  background-color: #93C5FD;
   cursor: not-allowed;
 }
 

@@ -1,0 +1,15 @@
+
+{
+  "name": "brave",
+  "port": 80,
+  "command": [
+    "caddy",
+    "reverse-proxy",
+    "--from",
+    "/",
+    "--to",
+    "https://api.search.brave.com",
+    "--insecure"
+  ],
+  "root": "."
+}

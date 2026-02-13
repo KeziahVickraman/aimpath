@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "linkup-mcp-server": {
+      "url": "https://server.smithery.ai/@LinkupPlatform/linkup-mcp-server/mcp",
+      "type": "http"
+    },
+    "perplexity-search": {
+      "url": "https://server.smithery.ai/arjunkmrm/perplexity-search/mcp",
+      "type": "http"
+    },
+    "context7-mcp": {
+      "url": "https://server.smithery.ai/@upstash/context7-mcp/mcp",
+      "type": "http"
+    }
+  }
+}
